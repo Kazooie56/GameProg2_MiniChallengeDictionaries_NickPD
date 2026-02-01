@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GameProg2_MiniChallengeDictionaries_NickPD", "GameProg2_MiniChallengeDictionaries_NickPD\GameProg2_MiniChallengeDictionaries_NickPD.csproj", "{FD052832-6BA7-41D1-B8FC-5A25751DD346}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FD052832-6BA7-41D1-B8FC-5A25751DD346}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FD052832-6BA7-41D1-B8FC-5A25751DD346}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FD052832-6BA7-41D1-B8FC-5A25751DD346}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FD052832-6BA7-41D1-B8FC-5A25751DD346}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {636FE9AA-F725-422C-97DB-D6EC79A4FC5F}
+	EndGlobalSection
+EndGlobal
